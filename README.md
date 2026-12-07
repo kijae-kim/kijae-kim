@@ -7,7 +7,6 @@
 <br>
 
 <a href="https://kijae-kim.github.io"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
-<a href="https://kiitstudy.tistory.com"><img src="https://img.shields.io/badge/Blog-FC4C02?style=for-the-badge&logo=tistory&logoColor=white" /></a>
 <a href="mailto:99hakssun@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <img src="https://komarev.com/ghpvc/?username=kijae-kim&style=for-the-badge&color=2E9EF7&label=VIEWS" />
 
@@ -217,7 +216,6 @@ graph LR
 
 <a href="mailto:99hakssun@gmail.com"><img src="https://img.shields.io/badge/99hakssun@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://kijae-kim.github.io"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
-<a href="https://kiitstudy.tistory.com"><img src="https://img.shields.io/badge/Tistory-FC4C02?style=for-the-badge&logo=tistory&logoColor=white" /></a>
 
 <br><br>
 
