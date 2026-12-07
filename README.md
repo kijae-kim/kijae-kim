@@ -8,7 +8,6 @@
 
 <a href="https://kijae-kim.github.io"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white" /></a>
 <a href="mailto:99hakssun@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<img src="https://komarev.com/ghpvc/?username=kijae-kim&style=for-the-badge&color=2E9EF7&label=VIEWS" />
 
 </div>
 
@@ -20,7 +19,6 @@
 - [💼 Career](#-career)
 - [🏆 Featured Projects](#-featured-projects)
 - [🛠 Tech Stack](#-tech-stack)
-- [📊 GitHub Stats](#-github-stats)
 - [🎖 Achievements](#-achievements)
 - [📫 Contact](#-contact)
 
@@ -176,23 +174,6 @@ LangChain · LangGraph · FastAPI (SSE) · BM25 · FAISS · Ollama · pywebview 
 **📚 Learning Now**<br>
 <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Algorithm-2E9EF7?style=for-the-badge&logo=thealgorithms&logoColor=white" />
-
-<br>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<a href="https://githubcard.com/kijae-kim/card?utm_source=github&utm_medium=readme"><img src="https://githubcard.com/kijae-kim.svg" alt="GitHub profile card" width="600" /></a>
-
-<br>
-
-<img src="https://github-readme-stats.vercel.app/api?username=kijae-kim&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kijae-kim&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-
-<img src="https://streak-stats.demolab.com?user=kijae-kim&theme=tokyonight&hide_border=true" />
-
-</div>
 
 <br>
 
