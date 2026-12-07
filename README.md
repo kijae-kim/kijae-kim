@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=260&section=header&text=Kim%20Kijae&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%C2%B7%20LLM%20%26%20RAG%20%C2%B7%20AI%20Backend&descAlignY=58&descSize=22" width="100%" />
+<img src="./assets/header.svg" alt="Kim Kijae · AI Engineer" width="100%" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=AX%EC%8B%9C%EB%8C%80%2C+%EB%A7%90%EC%9D%B4+%ED%86%B5%ED%95%98%EB%8A%94+%EA%B0%9C%EB%B0%9C%EC%9E%90;LLM+%2F+RAG+Application+Engineer;AI+Backend+Engineer+(FastAPI);Evaluate+first%2C+improve+with+numbers" alt="Typing SVG" /></a>
 
@@ -207,6 +207,6 @@ graph LR
 
 <br><br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=140&section=footer&text=Thank%20You!&fontSize=36&fontColor=ffffff&fontAlignY=65" width="100%" />
+<img src="./assets/footer.svg" alt="Thank You" width="100%" />
 
 </div>
