@@ -31,7 +31,7 @@
 ```python
 class KimKijae:
     def __init__(self):
-        self.role = "Junior AI Engineer"
+        self.role = "Aspiring AI Engineer (취업 준비 중)"
         self.focus = ["LLM / RAG", "AI Agent (LangGraph)", "AI Backend (FastAPI)"]
         self.location = "Seoul, Korea"
         self.education = "SSAFY 16기 (진행 중)"
@@ -45,11 +45,18 @@ class KimKijae:
 ```
 
 > **"AX시대, 말이 통하는 개발자"**<br>
-> 신문방송학·경영학을 전공하고 개발자가 되었습니다. 개발자와 고객 사이에서 대화하며 문제를 찾고, 코드로 해결합니다.
+> 신문방송학·경영학을 전공하고 AI 엔지니어를 향해 공부하고 만들고 있습니다. 개발자와 고객 사이에서 대화하며 문제를 찾고, 코드로 해결합니다.
 
 <br>
 
 ## 💼 Career
+
+### 🎓 삼성 청년 SW·AI 아카데미 (SSAFY) 16기 · **Python 비전공반** (2026.07 – 진행 중)
+
+- 🧩 알고리즘과 웹 풀스택(백엔드·프론트엔드) 집중 교육 과정
+- 🏅 과정 중 **삼성 SW 역량 테스트 A형** 취득 (2026.11)
+
+**핵심 기술** `Python` `Algorithm` `Django` `Vue.js` `SQL`
 
 ### 🧑‍💻 Slork (DANAYAD_AI) · **AI 엔지니어 인턴** (2025.07 – 2025.09)
 
