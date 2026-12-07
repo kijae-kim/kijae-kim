@@ -1,6 +1,6 @@
 ## Hi, I'm Kijae Kim 👋
 
-LLM · RAG · AI 백엔드를 공부하고 만드는 주니어 AI 엔지니어입니다.
+LLM · RAG · AI 백엔드를 만드는 주니어 AI 엔지니어이고, **AI 엔지니어 · AI 백엔드 포지션**을 찾고 있습니다.
 
 <a href="https://kijae-kim.github.io"><img src="https://img.shields.io/badge/Portfolio-222222?style=flat-square&logo=githubpages&logoColor=white" /></a>
 <a href="https://kiitstudy.tistory.com"><img src="https://img.shields.io/badge/Blog-FC4C02?style=flat-square&logo=tistory&logoColor=white" /></a>
