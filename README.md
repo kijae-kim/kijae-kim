@@ -56,7 +56,7 @@ class KimKijae:
 
 **핵심 기술** `Python` `Algorithm` `Django` `Vue.js` `SQL`
 
-### 🧑‍💻 Slork (DANAYAD_AI) · **AI 엔지니어 인턴** (2025.07 – 2025.09)
+### 🧑‍💻 Slogk (DANAYAD_AI) · **AI 엔지니어 인턴** (2025.07 – 2025.09)
 
 - 👕 K-Fashion 이미지 **8.3만 장**, 어노테이션 **30.9만 건**을 COCO → YOLO 형식으로 변환하는 데이터 파이프라인 구축
 - 🧹 겹친 박스 병합, 작은 박스 기준 강화(2% → 10%), 좌표 오류 제거로 **멈추던 학습 정상화**
@@ -183,7 +183,7 @@ LangChain · LangGraph · FastAPI (SSE) · BM25 · FAISS · Ollama · pywebview 
 graph LR
     A[🎓 건국대<br>신문방송·경영] --> B[💻 KDT<br>AI 챗봇·OCR]
     B --> C[🧠 이어드림스쿨<br>AI/ML]
-    C --> D[🧑‍💻 Slork<br>AI 엔지니어 인턴]
+    C --> D[🧑‍💻 Slogk<br>AI 엔지니어 인턴]
     D --> E[🥇 Sentencify<br>최우수상]
     E --> F[📄 Paper Agent<br>앱 배포]
     F --> G[🚀 SSAFY 16기]
@@ -194,7 +194,6 @@ graph LR
 - 🥇 **이어드림스쿨 기업연계 프로젝트 최우수상** · Sentencify (2025)
 - 📜 **삼성 SW 역량 테스트 A형** (2026.11)
 - 📜 **ADsP** 데이터분석 준전문가 (2025.11)
-- 📜 **SQLD** (2024)
 
 <br>
 
